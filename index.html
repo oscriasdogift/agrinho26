@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Projeto de Esteira Transportadora Automatizada com Arduino
+</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="progresso"></div>
+
+<nav>
+
+    <div class="logo">
+        AGRINHO 2026
+    </div>
+
+    <ul>
+
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#quem-somos">Quem Somos</a></li>
+        <li><a href="#problema">Problema</a></li>
+        <li><a href="#solucao">Solução</a></li>
+        <li><a href="#componentes">Componentes</a></li>
+        <li><a href="#matematica">Matemática II</a></li>
+        <li><a href="#robotica">Robótica</a></li>
+
+    </ul>
+
+</nav>
+
+<header id="inicio">
+
+    <div class="hero">
+
+        <span class="destaque">
+            PROGRAMA AGRINHO PARANÁ 2026
+        </span>
+
+        <h1>
+            PROJETO DE ESTEIRA TRANSPORTADORA AUTOMATIZADA COM ARDUINO QUE CONTA OS GRÃOS PARA EXATIDÃO DA COLHEITA
+        </h1>
+
+        <p>
+            Tecnologia, Automação, Agricultura de Precisão e Inovação
+            trabalhando juntas para tornar os processos agrícolas mais
+            eficientes e inteligentes.
+        </p>
+
+        <a href="#quem-somos" class="botao">
+            Conheça o Projeto
+        </a>
+
+    </div>
+
+</header>
+
+<section id="quem-somos" class="card">
+
+    <h2>Quem Somos</h2>
+
+    
+
+    </div>
+
+    <p>
+        Somos um grupo formado pelos estudantes
+        <strong>Davi, Vitor, Enzo e Bruno</strong>,
+        participantes do Programa Agrinho Paraná 2026.
+    </p>
+
+    <p>
+        Nosso trabalho foi desenvolvido nas disciplinas de
+        <strong>Robótica</strong> e
+        <strong>Matemática II</strong>,
+        sob orientação das professoras
+        <strong>Carol</strong> e
+        <strong>Adaiane</strong>.
+    </p>
+
+    <p>
+        A proposta surgiu da necessidade de compreender como a automação
+        pode auxiliar o agronegócio, permitindo que tarefas repetitivas
+        sejam realizadas de maneira mais rápida, precisa e eficiente.
+    </p>
+
+    <p>
+        Durante o desenvolvimento do projeto, pesquisamos tecnologias
+        utilizadas atualmente em sistemas de transporte industrial e em
+        equipamentos voltados para a agricultura de precisão.
+    </p>
+
+</section>
+
+<section id="problema" class="card">
+
+    <h2>O Problema</h2>
+
+    <p>
+        A agricultura moderna produz uma enorme quantidade de informações
+        diariamente. Em muitos casos, a contagem de sementes, grãos ou
+        produtos agrícolas ainda pode gerar erros quando realizada de
+        forma manual.
+    </p>
+
+    <p>
+        Pequenos erros de contagem podem resultar em diferenças
+        significativas quando analisamos grandes volumes de produção.
+        Isso pode dificultar o controle da colheita e prejudicar o
+        planejamento agrícola.
+    </p>
+
+    <p>
+        Além disso, processos manuais costumam exigir mais tempo e estão
+        sujeitos a falhas humanas, principalmente em situações que exigem
+        rapidez e precisão.
+    </p>
+
+    
+
+    </div>
+
+</section>
+
+<section id="solucao" class="card">
+
+    <h2>Nossa Solução</h2>
+
+    <p>
+        Para resolver esse problema, desenvolvemos uma esteira
+        transportadora automatizada controlada por Arduino.
+    </p>
+
+    <p>
+        O sistema é capaz de movimentar os grãos por meio de uma esteira
+        construída com materiais reutilizados e componentes eletrônicos
+        de baixo custo.
+    </p>
+
+    <p>
+        Durante a passagem dos grãos, um sensor realiza a detecção e a
+        contagem automática, enviando as informações para o Arduino.
+    </p>
+
+    <p>
+        Dessa forma, é possível obter uma contagem mais precisa,
+        reduzindo erros e demonstrando como a automação pode contribuir
+        para a agricultura moderna.
+    </p>
+
+</section>
+
+<section class="estatisticas">
+
+    <div class="estatistica">
+
+        <h3>4</h3>
+
+        <p>
+            Integrantes
+        </p>
+
+    </div>
+
+    <div class="estatistica">
+
+        <h3>2</h3>
+
+        <p>
+            Disciplinas
+        </p>
+
+    </div>
+
+    <div class="estatistica">
+
+        <h3>1</h3>
+
+        <p>
+            Protótipo
+        </p>
+
+    </div>
+
+    <div class="estatistica">
+
+        <h3>100%</h3>
+
+        <p>
+            Dedicação
+        </p>
+
+    </div>
+
+</section>
+
+<section id="componentes">
+
+    <h2 class="titulo-centro">
+        Componentes Utilizados
+    </h2>
+
+    <div class="cards">
+
+        <div class="material-card">
+            <h3>Arduino Uno</h3>
+            <p>Controle principal do projeto.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Motor DC</h3>
+            <p>Movimentação da esteira.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Sensor Infravermelho</h3>
+            <p>Contagem dos grãos.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Ponte H L298N</h3>
+            <p>Controle do motor.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Protoboard</h3>
+            <p>Montagem dos circuitos.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Jumpers</h3>
+            <p>Conexões elétricas.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Câmara de Pneu</h3>
+            <p>Correia da esteira.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Peças Impressas em 3D</h3>
+            <p>Rolamentos e suportes.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>MDF</h3>
+            <p>Estrutura principal.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Palitos de Picolé</h3>
+            <p>Utilizados na construção e reforço da estrutura da esteira.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>Fonte de Alimentação</h3>
+            <p>Energia do sistema.</p>
+        </div>
+
+        <div class="material-card">
+            <h3>LEDs Indicadores</h3>
+            <p>Sinalização visual.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="matematica" class="card">
+
+    <h2>Matemática II no Projeto</h2>
+
+    <p>
+        A disciplina de Matemática II esteve presente principalmente na
+        lógica utilizada para programar o Arduino e controlar o processo
+        de contagem dos grãos.
+    </p>
+
+    <p>
+        Durante o desenvolvimento do sistema, utilizamos conceitos de
+        raciocínio lógico, sequência de comandos, análise de resultados,
+        organização de dados e estruturação de algoritmos.
+    </p>
+
+    <p>
+        Cada vez que um grão passa pelo sensor, uma informação é enviada
+        para o Arduino. O programa interpreta esse sinal e adiciona uma
+        unidade ao contador armazenado na memória do sistema.
+    </p>
+
+    <p>
+        Dessa forma, a Matemática II contribui para o entendimento da
+        lógica necessária para que a contagem aconteça de maneira correta,
+        organizada e confiável.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Exemplo da Lógica de Contagem</h2>
+
+    <p>
+        O funcionamento básico pode ser representado da seguinte forma:
+    </p>
+
+    <div class="codigo">
+
+<pre>
+Início
+
+contador = 0
+
+Se sensor detectar um grão:
+    contador = contador + 1
+
+Exibir resultado
+
+Fim
+</pre>
+
+    </div>
+
+    <p>
+        Embora seja uma lógica simples, esse princípio é utilizado em
+        diversos equipamentos industriais e agrícolas para realizar
+        contagens automáticas com alta precisão.
+    </p>
+
+</section>
+
+<section id="robotica" class="card">
+
+    <h2>Aplicação da Robótica</h2>
+
+    <p>
+        A robótica foi essencial para transformar a ideia do projeto em
+        um protótipo funcional.
+    </p>
+
+    <p>
+        Utilizamos componentes eletrônicos, programação e estruturas
+        mecânicas para criar um sistema capaz de transportar e contabilizar
+        grãos automaticamente.
+    </p>
+
+    <p>
+        O Arduino atua como o cérebro do sistema, recebendo informações
+        dos sensores e controlando o funcionamento dos componentes.
+    </p>
+
+    <p>
+        A integração entre hardware e software permitiu construir um
+        equipamento capaz de simular situações encontradas na agricultura
+        moderna e na automação industrial.
+    </p>
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>Funcionamento da Esteira</h2>
+
+    <p>
+        A esteira transportadora foi construída utilizando uma estrutura
+        resistente, composta por MDF, peças impressas em 3D e uma câmara
+        de pneu reutilizada que funciona como correia transportadora.
+    </p>
+
+    <p>
+        O motor DC é responsável por gerar o movimento necessário para
+        deslocar os grãos ao longo da estrutura.
+    </p>
+
+    <p>
+        Enquanto os grãos se movimentam pela esteira, o sensor realiza
+        sua identificação e envia os dados para o Arduino.
+    </p>
+
+    <p>
+        Todo o processo ocorre automaticamente, simulando sistemas
+        utilizados em linhas de produção e processos agrícolas modernos.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Agricultura de Precisão</h2>
+
+    <p>
+        A agricultura de precisão utiliza tecnologias avançadas para
+        coletar, processar e analisar informações relacionadas à produção
+        agrícola.
+    </p>
+
+    <p>
+        Atualmente, sensores, computadores, máquinas automatizadas e
+        sistemas inteligentes auxiliam produtores rurais em diversas
+        atividades do campo.
+    </p>
+
+    <p>
+        O objetivo é aumentar a produtividade, reduzir desperdícios e
+        melhorar a utilização dos recursos disponíveis.
+    </p>
+
+    <p>
+        Nosso projeto busca representar essa realidade por meio de uma
+        solução simples, porém eficiente, capaz de demonstrar como a
+        automação pode contribuir para o agronegócio.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Desenvolvimento do Projeto</h2>
+
+    <div class="timeline">
+
+        <div class="evento">
+            <h3>1. Pesquisa</h3>
+
+            <p>
+                Inicialmente realizamos pesquisas sobre automação,
+                agricultura de precisão e sistemas de transporte
+                automatizados.
+            </p>
+        </div>
+
+        <div class="evento">
+            <h3>2. Planejamento</h3>
+
+            <p>
+                Definimos os materiais necessários, o formato da esteira e
+                a posição dos sensores e componentes eletrônicos.
+            </p>
+        </div>
+
+        <div class="evento">
+            <h3>3. Construção</h3>
+
+            <p>
+                Iniciamos a montagem da estrutura utilizando MDF,
+                palitos de dente, peças impressas em 3D e a câmara de pneu.
+            </p>
+        </div>
+
+        <div class="evento">
+            <h3>4. Programação</h3>
+
+            <p>
+                Desenvolvemos o código responsável por controlar o motor e
+                realizar a contagem automática dos grãos.
+            </p>
+        </div>
+
+        <div class="evento">
+            <h3>5. Testes</h3>
+
+            <p>
+                Foram realizados diversos testes para corrigir falhas e
+                melhorar a precisão do sistema.
+            </p>
+        </div>
+
+        <div class="evento">
+            <h3>6. Finalização</h3>
+
+            <p>
+                Após os ajustes finais, o protótipo ficou pronto para
+                demonstração e apresentação.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>Benefícios do Projeto</h2>
+
+    <ul>
+
+        <li>Automação da contagem dos grãos.</li>
+
+        <li>Redução de erros humanos.</li>
+
+        <li>Maior precisão nos processos.</li>
+
+        <li>Aplicação prática da robótica.</li>
+
+        <li>Integração entre tecnologia e agricultura.</li>
+
+        <li>Estimula a inovação entre os estudantes.</li>
+
+        <li>Desenvolvimento do raciocínio lógico.</li>
+
+        <li>Aprendizagem prática baseada em projetos.</li>
+
+        <li>Utilização de materiais reaproveitados.</li>
+
+        <li>Compreensão da agricultura de precisão.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>Sustentabilidade</h2>
+
+    <p>
+        Um dos diferenciais do projeto é a utilização de materiais
+        reaproveitados, como a câmara de pneu utilizada na construção da
+        esteira.
+    </p>
+
+    <p>
+        A reutilização de materiais reduz desperdícios e demonstra que é
+        possível desenvolver soluções tecnológicas de maneira sustentável.
+    </p>
+
+    <p>
+        Além disso, o projeto incentiva a conscientização ambiental e a
+        busca por alternativas inovadoras que contribuam para a preservação
+        dos recursos naturais.
+    </p>
+
+</section>
+
+
+
+
+                
+<section class="card">
+
+    <h2>Resultados Esperados</h2>
+
+    <p>
+        Esperamos demonstrar que a automação pode contribuir para a
+        melhoria dos processos agrícolas, tornando atividades de contagem
+        mais rápidas e precisas.
+    </p>
+
+    <p>
+        O projeto também busca mostrar aos estudantes a importância da
+        tecnologia na resolução de problemas reais, aproximando os
+        conhecimentos adquiridos em sala de aula das aplicações do mundo
+        profissional.
+    </p>
+
+    <p>
+        Além disso, pretendemos incentivar o interesse pela robótica,
+        programação e inovação tecnológica, áreas que possuem grande
+        relevância para o futuro.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Impacto da Tecnologia no Agronegócio</h2>
+
+    <p>
+        O agronegócio é um dos setores mais importantes da economia
+        brasileira e tem passado por constantes transformações graças ao
+        avanço tecnológico.
+    </p>
+
+    <p>
+        Atualmente, máquinas inteligentes, sensores, drones, sistemas de
+        monitoramento e softwares especializados auxiliam produtores na
+        tomada de decisões mais rápidas e eficientes.
+    </p>
+
+    <p>
+        Projetos como este ajudam a compreender como essas tecnologias
+        funcionam e como podem ser utilizadas para aumentar a eficiência
+        da produção agrícola.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Aprendizagens Obtidas</h2>
+
+    <p>
+        Durante o desenvolvimento do projeto, adquirimos conhecimentos em
+        programação, eletrônica básica, automação, montagem de estruturas
+        mecânicas e utilização de sensores.
+    </p>
+
+    <p>
+        Também desenvolvemos habilidades importantes como trabalho em
+        equipe, criatividade, organização, responsabilidade e resolução
+        de problemas.
+    </p>
+
+    <p>
+        A experiência permitiu transformar conceitos teóricos em práticas
+        concretas, tornando o aprendizado mais significativo e motivador.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>Conclusão</h2>
+
+    <p>
+        O Projeto de Esteira Transportadora Automatizada com Arduino que
+        Conta os Grãos para Exatidão da Colheita demonstrou como a união
+        entre tecnologia e agricultura pode gerar soluções eficientes e
+        inovadoras.
+    </p>
+
+    <p>
+        A utilização do Arduino, dos sensores e da automação permitiu a
+        criação de um sistema capaz de realizar a contagem automática dos
+        grãos com precisão e rapidez.
+    </p>
+
+    <p>
+        Além dos conhecimentos técnicos adquiridos, o projeto fortaleceu
+        habilidades importantes para nossa formação acadêmica e pessoal,
+        como cooperação, planejamento e pensamento crítico.
+    </p>
+
+    <p>
+        Dessa forma, acreditamos que este trabalho representa uma
+        importante experiência de aprendizagem e demonstra o potencial da
+        tecnologia como ferramenta para o desenvolvimento sustentável da
+        agricultura.
+    </p>
+
+</section>
+
+<section class="card agradecimentos">
+
+    <h2>Agradecimentos</h2>
+
+    <p>
+        Agradecemos às professoras Carol e Adaiane pelo apoio, orientação
+        e incentivo durante todas as etapas do projeto.
+    </p>
+
+    <p>
+        Também agradecemos à escola, aos colegas e ao Programa Agrinho
+        Paraná pela oportunidade de desenvolver conhecimentos práticos e
+        inovadores por meio deste trabalho.
+    </p>
+
+</section>
+
+<footer>
+
+    <div class="footer-conteudo">
+
+        <h3>
+            AGRINHO PARANÁ 2026
+        </h3>
+
+        <p>
+            Projeto de Esteira Transportadora Automatizada com Arduino
+            que Conta os Grãos para Exatidão da Colheita
+        </p>
+
+        <hr>
+
+        <p>
+            Integrantes:
+            Davi • Vitor • Enzo • Bruno
+        </p>
+
+        <p>
+            Disciplinas:
+            Robótica e Matemática II
+        </p>
+
+        <p>
+            Professoras:
+            Carol e Adaiane
+        </p>
+
+        <p>
+            © 2026 - Todos os direitos reservados
+        </p>
+
+    </div>
+
+</footer>
+
+<a href="#inicio" class="topo">
+    ↑
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
